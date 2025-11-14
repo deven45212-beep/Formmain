@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form_main</title>
+    <style>
+        /* General Styles */
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #0d0d0d;
+            /* black background */
+            color: #e0e0e0;
+            /* light grey text */
+            line-height: 1.6;
+        }
+
+        /* Header */
+        header {
+            background-color: #001a33;
+            /* dark blue */
+            color: #00ff99;
+            /* green text */
+            text-align: center;
+            padding: 20px;
+            font-size: 1.8rem;
+            font-weight: bold;
+            position: sticky;
+            /* stays at top */
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
+        }
+
+        /* Form Container */
+        main {
+            max-width: 600px;
+            margin: 40px auto;
+            padding: 25px;
+            background-color: #1a1a1a;
+            /* dark grey box */
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.7);
+        }
+
+        /* Form Elements */
+        form div {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: bold;
+            color: #66ccff;
+            /* light blue */
+        }
+
+        input,
+        select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #333;
+            border-radius: 6px;
+            font-size: 1rem;
+            background-color: #262626;
+            color: #e0e0e0;
+        }
+
+        input:focus,
+        select:focus {
+            outline: none;
+            border-color: #00ff99;
+            /* green glow */
+            box-shadow: 0 0 6px #00ff99;
+        }
+
+        /* Radio & Checkbox */
+        input[type="radio"],
+        input[type="checkbox"] {
+            width: auto;
+            margin-right: 6px;
+        }
+
+        /* Terms */
+        small {
+            color: #b3e6ff;
+        }
+
+        /* Button */
+        button {
+            display: block;
+            margin: 25px auto 0;
+            padding: 12px 30px;
+            background-color: #00cc66;
+            /* green */
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: #ffffff;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+        }
+
+        button:hover {
+            background-color: #00994d;
+            /* darker green */
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div><b><big><big>FILL THE FORM</big></big></b></div>
+    </header>
+    <hr>
+
+    <main>
+        <form action="/submit.php">
+            <div>
+                <label for="name">Name</label>
+                <input id="name" type="text" placeholder="Enter Name" required>
+            </div>
+            <div>
+                <label for="ph">Contact No.</label>
+                <input id="ph" type="tel" placeholder="Add Contact" required>
+            </div>
+            <div>
+                <label for="email">Enter Email Id</label>
+                <input id="email" type="email" placeholder="Enter Email Id" required>
+            </div>
+            <div>
+                <label for="dob">Date Of Birth</label>
+                <input type="date" id="dob" placeholder="Insert Dte Of Birth" required>
+            </div>
+            <div>
+                <label for="gender">Select Gender</label>
+                <select id="gender" required>
+                    <option value="" disabled selected>Select Gender</option>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+            <div>
+                <div>Profession</div>
+                <label for="clg stud"><small>College Student</small></label>
+                <input type="radio" id="clg stud" name="stud" required>
+
+                <label for="school student"><small>School Student</small></label>
+                <input type="radio" name="stud" id="school student" required>
+
+                <label for="paisa"><small>Paisa Kama Raha Hu</small></label>
+                <input type="radio" name="stud" id="paisa" required>
+
+                <label for="drop"><small>Dropper Hu :(</small></label>
+                <input type="radio" name="stud" id="drop" required>
+            </div><br>
+            <div>
+                <div><b>Terms and Condition</b></div>
+                <div>
+                    These information are used by Deven and i have no problem with it. I am completely fine for sharing
+                    my <br>
+                    personal stuff with Deven and i hereby accept that i am son of Deven :)
+                </div>
+                <label for="t&c"><small>I Accept Above T&C</small></label>
+                <input type="checkbox" id="t&c" required>
+
+            </div>
+        </form>
+        <div>
+            <a href="file:///C:/Users/deven/Documents/not%20for%20beginner/video.html" target="_blank"><button><b><big>Submit</big></b></button></a>
+        </div>
+    </main>
+</body>
+
+</html>
